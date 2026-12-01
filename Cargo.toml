@@ -55,7 +55,7 @@ ordered-float = { default-features = false, version = "5" }
 # randomization
 getrandom = { default-features = false, version = "0.3" }
 rand = { default-features = false, version = "0.9" }
-rand_distr = { default-features = false, version = "0.5" }
+rand_distr = { default-features = false, version = "0.6" }
 # serialization
 serde = { default-features = false, features = ["derive"], version = "1" }
 serde_derive = { version = "1" }
