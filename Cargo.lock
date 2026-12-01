@@ -394,6 +394,18 @@ dependencies = [
  "allocator-api2",
  "equivalent",
  "foldhash",
+ "rustc-std-workspace-alloc",
+]
+
+[[package]]
+name = "hashbrown"
+version = "0.17.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
+dependencies = [
+ "allocator-api2",
+ "equivalent",
+ "foldhash",
  "rayon",
  "rustc-std-workspace-alloc",
  "serde",
@@ -804,7 +816,7 @@ dependencies = [
 name = "rshyper-algo"
 version = "0.2.0"
 dependencies = [
- "hashbrown 0.16.1",
+ "hashbrown 0.17.2",
  "num-traits",
  "ordered-float",
  "rayon",
@@ -824,7 +836,7 @@ dependencies = [
  "anyhow",
  "contained",
  "getrandom",
- "hashbrown 0.16.1",
+ "hashbrown 0.17.2",
  "num-traits",
  "paste",
  "rand 0.9.2",
@@ -846,7 +858,7 @@ version = "0.2.0"
 dependencies = [
  "criterion",
  "getrandom",
- "hashbrown 0.16.1",
+ "hashbrown 0.17.2",
  "num-traits",
  "paste",
  "rand 0.9.2",
