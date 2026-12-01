@@ -45,7 +45,7 @@ criterion = { version = "0.8" }
 # concurrency & parallelism
 rayon = { default-features = false, version = "1" }
 # data structures
-hashbrown = { default-features = false, version = "0.16" }
+hashbrown = { default-features = false, version = "0.17" }
 # error-handling
 anyhow = { default-features = false, version = "1" }
 thiserror = { default-features = false, version = "2" }
