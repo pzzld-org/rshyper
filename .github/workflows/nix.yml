@@ -27,7 +27,7 @@ jobs:
           ref: ${{ github.ref }}
           token: ${{ github.token }}
       - name: Setup Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           github_access_token: ${{ github.token}}
       - name: Build
